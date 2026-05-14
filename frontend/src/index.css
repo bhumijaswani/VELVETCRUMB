@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-cream-50 text-cocoa-800 font-body; }
+  h1, h2, h3 { @apply font-display; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-cocoa-600 hover:bg-cocoa-700 text-cream-100 font-body font-bold px-6 py-3 rounded-full transition-all duration-200 shadow-md hover:shadow-lg active:scale-95;
+  }
+  .btn-secondary {
+    @apply border-2 border-cocoa-600 text-cocoa-600 hover:bg-cocoa-600 hover:text-cream-100 font-body font-bold px-6 py-3 rounded-full transition-all duration-200;
+  }
+  .btn-gold {
+    @apply bg-gold-500 hover:bg-gold-400 text-cocoa-800 font-body font-bold px-6 py-3 rounded-full transition-all duration-200 shadow-md;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+  .input-field {
+    @apply w-full border border-cocoa-300/40 rounded-xl px-4 py-3 text-cocoa-800 bg-cream-50 focus:outline-none focus:ring-2 focus:ring-cocoa-400 focus:border-transparent transition-all;
+  }
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide;
+  }
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fdf8ed; }
+::-webkit-scrollbar-thumb { background: #8b5e3c; border-radius: 3px; }
